@@ -2,6 +2,8 @@
 
 This is the first page for new users. Follow these steps and the project will be ready in VS Code.
 
+Need the full onboarding + admin access playbook? See `Guidestep.md`.
+
 Repository:
 - https://github.com/KarolAtkinson/SECIDS
 

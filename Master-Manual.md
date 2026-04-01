@@ -67,6 +67,9 @@ source .venv_test/bin/activate
 python3 WebUI/live_server.py
 ```
 
+## New Device Setup Guide
+- For full install, extensions, admin login, and cross-device onboarding, use `Guidestep.md`.
+
 ## How to Use This Manual
 1. Start with Part I for onboarding and setup.
 2. Use Part II for automation/command workflows.
@@ -76,6 +79,7 @@ python3 WebUI/live_server.py
 
 ## References
 ### Internal Project References
+- `Guidestep.md`
 - `Root/README.md`
 - `WebUI/app.py`
 - `WebUI/templates/index.html`
